@@ -12860,6 +12860,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     return a;
   })();
   var NAME = "\u0625\u0639\u062F\u0627\u062F \u0623/ \u0634\u0631\u064A\u0641 \u0627\u0644\u062F\u0645\u0631\u062F\u0627\u0634";
+  var SUP = "\u0625\u0634\u0631\u0627\u0641 \u0623/ \u0643\u0627\u0631\u0645 \u0625\u0645\u0628\u0627\u0628\u064A";
+  var DEP = "\u0627\u0644\u0648\u0643\u064A\u0644: \u0623/ \u0639\u0628\u062F \u0627\u0644\u0631\u062D\u0645\u0646 \u0627\u0644\u062D\u062F\u0627\u062F";
+  var PRIN = "\u0627\u0644\u0645\u062F\u064A\u0631: \u0623/ \u0633\u0639\u062F \u0627\u0644\u0634\u0647\u0631\u0627\u0646\u064A";
   var faces = ["\u{1F604}", "\u{1F60A}", "\u{1F601}", "\u{1F973}"];
   var sadFace = "\u{1F622}";
   var ar2 = (n) => n.toLocaleString("ar-EG");
@@ -13094,6 +13097,14 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   var rightOrder = [3, 0, 4, 2, 1];
   function NameBanner({ small }) {
     return /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: small ? "sg-name sg-name-small" : "sg-name", children: NAME });
+  }
+  function Credits() {
+    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "sg-credits", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { children: NAME }),
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { children: SUP }),
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { children: DEP }),
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { children: PRIN })
+    ] });
   }
   function Match() {
     const [left, setLeft] = (0, import_react30.useState)(null);
@@ -13427,7 +13438,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           newClass();
         }, children: "\u062D\u0635\u0629 \u062C\u062F\u064A\u062F\u0629" })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(NameBanner, { small: true })
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Credits, {})
     ] });
     return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(cu, { lang: "ar", dir: "rtl", children: [
       /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(NameBanner, {}),
@@ -13561,7 +13572,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           streak >= 2 ? ` \xB7 \u{1F525} ${ar2(streak)} \u0645\u062A\u062A\u0627\u0644\u064A\u0629` : ""
         ] })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(NameBanner, { small: true })
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Credits, {})
     ] });
   }
 
