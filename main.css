@@ -6158,13 +6158,13 @@ html body h1.file-title {
   margin: 0;
 }
 .sg-qshape {
-  width: 128px;
-  height: 128px;
+  width: 220px;
+  height: 220px;
   border-radius: 50%;
   object-fit: cover;
   flex-shrink: 0;
-  border: 5px solid #f5b301;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, .3);
+  border: 6px solid #f5b301;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, .32);
   background: #fff;
 }
 @media (max-width: 520px) {
@@ -6172,8 +6172,8 @@ html body h1.file-title {
     gap: 10px;
   }
   .sg-qshape {
-    width: 88px;
-    height: 88px;
+    width: 148px;
+    height: 148px;
     border-width: 4px;
   }
 }
