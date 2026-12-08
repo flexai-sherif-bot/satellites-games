@@ -6147,4 +6147,34 @@ html body h1.file-title {
     0 3px 5px rgba(0, 0, 0, .18);
   animation: sg-pulse 1.6s ease-in-out infinite;
 }
+.sg-qwrap {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 12px 0 18px;
+}
+.sg-qwrap .sg-qbox {
+  flex: 1;
+  margin: 0;
+}
+.sg-qshape {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 5px solid #f5b301;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, .3);
+  background: #fff;
+}
+@media (max-width: 520px) {
+  .sg-qwrap {
+    gap: 10px;
+  }
+  .sg-qshape {
+    width: 88px;
+    height: 88px;
+    border-width: 4px;
+  }
+}
 /*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/
